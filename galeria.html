@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Nuestros Recuerdos 💖</title>
+  <link rel="stylesheet" href="style.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<div class="galeria-container">
+
+  <h1>Nuestros Recuerdos ✨</h1>
+
+  <div class="contador">
+  <h2 id="tiempoJuntos"></h2>
+</div>
+
+  <div class="tabs">
+
+  <button class="tab-btn"
+    onclick="abrirTab('carta')">
+    💌 Carta
+  </button>
+
+  <button class="tab-btn"
+    onclick="abrirTab('razones')">
+    ❤️ Razones
+  </button>
+
+  <button class="tab-btn"
+    onclick="abrirTab('recuerdo')">
+    ✨ Recuerdo
+  </button>
+
+  <button class="tab-btn"
+    onclick="abrirTab('Mensaje Secreto')">
+    🌙 Mensaje Secreto
+  </button>
+
+    <button class="tab-btn"
+    onclick="abrirTab('Futuro')">
+    💛Futuro
+  </button>
+
+   <button class="tab-btn"
+    onclick="abrirTab('Gracias')">
+    🫶 Gracias
+  </button>
+</div>
+
+<div id="carta" class="tab-contenido">
+  Desde que llegaste a mi vida todo se siente más bonito.
+Gracias por cada risa, cada abrazo y cada momento contigo.
+Eres mi lugar favorito, mi tranquilidad y también mi felicidad.
+No importa cuánto pase, siempre voy a elegirte a ti. Te amo infinito 💛
+</div>
+
+<div id="razones" class="tab-contenido">
+💛 Amo cómo me haces sentir en paz.
+
+💛 Amo tu sonrisa incluso en los días difíciles.
+
+💛 Amo cada pequeño momento contigo.
+
+💛 Amo la manera en que conviertes días normales en recuerdos especiales.
+
+💛 Y sobre todo, amo que seas tú. 
+</div>
+
+<div id="recuerdo" class="tab-contenido">
+  Todavía recuerdo la emoción de hablar contigo al principio.
+Cada momento fue haciendo que me enamorara más de ti,
+Y sinceramente, no cambiaría nada de nuestra historia.
+Porque contigo encontré algo que jamás quiero perder. 
+</div>
+
+<div id="Mensaje Secreto" class="tab-contenido">
+  Si algún día dudas de cuánto te amo,
+vuelve aquí y recuerda que siempre habrá alguien
+pensando en ti, cuidándote y queriéndote con todo el corazón. 💛
+</div>
+
+<div id="Futuro" class="tab-contenido">
+Quiero seguir creando recuerdos contigo,
+viajar contigo,
+reír contigo,
+y vivir muchísimos momentos más a tu lado.
+Porque mi lugar favorito siempre será contigo. ✨
+</div>
+
+<div id="Gracias" class="tab-contenido">
+Gracias por aparecer en mi vida.
+Gracias por escucharme, por entenderme y por quedarte.
+Puede que no sea perfecto,
+pero todo lo que hago para ti es completamente real. 💛
+</div>
+
+  <div class="galeria">
+
+    <div class="foto-card">
+      <img src="foto1.jpg" 
+      onclick="mostrarTexto(this)">
+      <div class="mensaje">
+        Contigo todo es mejor 
+      </div>
+    </div>
+
+    <div class="foto-card">
+      <img src="foto2.jpg" 
+      onclick="mostrarTexto(this)">
+      <div class="mensaje">
+        Mi lugar favorito eres tú 
+      </div>
+    </div>
+
+    <div class="foto-card">
+      <img src="foto3.jpg" 
+      onclick="mostrarTexto(this)">
+      <div class="mensaje">
+        Gracias por existir 
+      </div>
+    </div>
+
+    <div class="foto-card">
+      <img src="foto5.jpg" 
+      onclick="mostrarTexto(this)">
+      <div class="mensaje">
+        Siempre voy a elegirte 
+      </div>
+    </div>
+
+        <div class="foto-card">
+      <img src="foto6.jpg" 
+      onclick="mostrarTexto(this)">
+      <div class="mensaje">
+        Mi paz tiene tus ojos 
+      </div>
+    </div>
+
+        <div class="foto-card">
+      <img src="foto7.jpg" 
+      onclick="mostrarTexto(this)">
+      <div class="mensaje">
+        Que bonito tenerte 
+      </div>
+    </div>
+
+        <div class="foto-card">
+      <img src="foto8.jpg" 
+      onclick="mostrarTexto(this)">
+      <div class="mensaje">
+        Te amo infinito
+      </div>
+    </div>
+
+        <div class="foto-card">
+      <img src="foto9.jpg" 
+      onclick="mostrarTexto(this)">
+      <div class="mensaje">
+        Mi hogar eres tú 
+      </div>
+    </div>
+
+        <div class="foto-card">
+      <img src="foto10.jpg" 
+      onclick="mostrarTexto(this)">
+      <div class="mensaje">
+        Mi felicidad tiene tu nombre
+      </div>
+    </div>
+
+        <div class="foto-card">
+      <img src="foto11.jpg" 
+      onclick="mostrarTexto(this)">
+      <div class="mensaje">
+        Tú haces todo mejor
+      </div>
+    </div>
+
+        <div class="foto-card">
+      <img src="foto12.jpg" 
+      onclick="mostrarTexto(this)">
+      <div class="mensaje">
+        Mi mejor casualidad 
+      </div>
+    </div>
+
+
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+
+<body class="fade-in">
+</html>
